@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Laboratorio</string>
+    <string name="primer_mensaje">Elegi una opción </string>
+    <string name="button_piedra">Piedra</string>
+    <string name="button_papel">Papel</string>
+    <string name="button_tijera">Tijera</string>
+    <string name="button_volver">Volver</string>
+</resources>

@@ -19,19 +19,9 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-        val piedra = findViewById<Button>(R.id.buttonPiedra)
-        val papel = findViewById<Button>(R.id.buttonPapel)
-        val tijera = findViewById<Button>(R.id.buttonTijera)
 
-        piedra.setOnClickListener {sendEleccion("Piedra")}
-        papel.setOnClickListener {sendEleccion("Papel")}
-        tijera.setOnClickListener {sendEleccion("Tijera")}
 
     }
 
-    private fun sendEleccion(eleccion: String) {
-        val intent = Intent(this, SegundaActivity::class.java)
-        intent.putExtra("eleccion", eleccion)
-        startActivity(intent)
-    }
+
 }
